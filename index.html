@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111315"><title>YB Construction Kandy | Excavation, Rock Breaking & Heavy Machinery Services</title><meta name="description" content="YB Construction provides excavation, rock breaking, heavy machinery and material transport services in Kandy, Matale, Peradeniya and across Sri Lanka. Request a project quotation.">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111315"><script>try{const savedTheme=localStorage.getItem("yb-theme");if(savedTheme==="light"||savedTheme==="dark")document.documentElement.dataset.theme=savedTheme;}catch(e){}</script><title>YB Construction Kandy | Excavation, Rock Breaking & Heavy Machinery Services</title><meta name="description" content="YB Construction provides excavation, rock breaking, heavy machinery and material transport services in Kandy, Matale, Peradeniya and across Sri Lanka. Request a project quotation.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="YB Construction">
 <meta name="geo.region" content="LK-2">
@@ -39,6 +39,41 @@ body.menu-open{overflow:hidden}
 .legal-links a{font-size:.76rem;color:var(--gold);text-decoration:underline;text-underline-offset:4px}
 @media(max-width:760px){.legal-grid{grid-template-columns:1fr}.reveal{transform:translate3d(0,16px,0)}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;will-change:auto}.service,.machine,.project,.feature,.testimony{transition:none}}
+
+/* Accessible light theme; hero photography stays dark for text contrast */
+:root{color-scheme:dark;--bg:#111315;--panel:#1b1f22;--gold:#d6a23a;--ivory:#f4f2ed;--muted:#a7aaa8;--line:#ffffff20;--surface:#15181a;--field:#111416;--header-solid:#111315ed}
+:root[data-theme="light"]{color-scheme:light;--bg:#f5f5f1;--panel:#ffffff;--gold:#a87312;--ivory:#202528;--muted:#626b6d;--line:#20252820;--surface:#e9ece8;--field:#ffffff;--header-solid:#f7f8f4ed}
+.theme-toggle{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ivory);font-size:1.25rem;cursor:pointer;transition:transform .25s,border-color .25s}
+.theme-toggle:hover{transform:rotate(18deg);border-color:var(--gold)}
+:root[data-theme="light"] body{background:var(--bg);color:var(--ivory)}
+:root[data-theme="light"] header.scrolled{background:var(--header-solid);border-color:var(--line)}
+:root[data-theme="light"] .links a{color:#273033}
+:root[data-theme="light"] .links a:hover{color:var(--gold)}
+:root[data-theme="light"] .ticker,:root[data-theme="light"] .dark{background:var(--surface);color:var(--ivory)}
+:root[data-theme="light"] .ticker{color:#424b4d}
+:root[data-theme="light"] .machine,:root[data-theme="light"] .testimony,:root[data-theme="light"] .legal-card,:root[data-theme="light"] .contactcard,:root[data-theme="light"] .form{background:var(--panel);color:var(--ivory);border-color:var(--line)}
+:root[data-theme="light"] .feature{border-color:var(--line)}
+:root[data-theme="light"] .field input,:root[data-theme="light"] .field textarea,:root[data-theme="light"] .field select{background:var(--field);color:var(--ivory);border-color:#20252835}
+:root[data-theme="light"] .faq button{color:var(--ivory)}
+:root[data-theme="light"] footer{background:#e8ebe7;color:#202528;border-color:var(--line)}
+:root[data-theme="light"] .footgrid p,:root[data-theme="light"] .footgrid a,:root[data-theme="light"] .copyright{color:#596265}
+:root[data-theme="light"] .copyright{border-color:var(--line)}
+:root[data-theme="light"] .legal-card p,:root[data-theme="light"] .legal-card li{color:#626b6d}
+:root[data-theme="light"] .legal-card h3{color:#202528}
+:root[data-theme="light"] .answer{color:#626b6d}
+:root[data-theme="light"] .lang,:root[data-theme="light"] .menu{color:#202528;border-color:#20252835}
+:root[data-theme="light"] .btn.outline{color:#f4f2ed;border-color:#ffffff80}
+:root[data-theme="light"] .hero{color:#f4f2ed}
+:root[data-theme="light"] .hero p{color:#e0ded8}
+:root[data-theme="light"] .hero .stats small{color:#c9c7c0}
+:root[data-theme="light"] .hero .eyebrow{color:#e8b84e}
+:root[data-theme="light"] .band{background:#d6a23a;color:#111315}
+:root[data-theme="light"] .band .btn{background:#111315;color:#f4f2ed}
+:root[data-theme="light"] .float a:first-child{background:#202528;color:#fff}
+:root[data-theme="light"] .toast{background:#202528;color:#fff}
+:root[data-theme="light"] .legal{border-color:var(--line)}
+@media(max-width:760px){:root[data-theme="light"] .links.open{background:#f5f5f1f7}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -56,7 +91,7 @@ body.menu-open{overflow:hidden}
 }
 </script></head>
 <body><div class="topline" id="progress"></div>
-<header id="header"><div class="wrap nav"><a class="brand" href="#home"><img class="brand-logo" src="https://raw.githubusercontent.com/lkwebforge-design/Yb-constructions/main/c0fa46f8-7f95-4ecb-bce4-dfa47e7bdd14.jpeg" alt="YB Construction logo"><span class="brand-copy"><strong>YB CONSTRUCTION</strong><small>ENGINEERING & HEAVY SERVICES</small></span></a><nav class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#machinery">Machinery</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#areas">Service Areas</a><a href="#contact">Contact</a></nav><div class="navright"><button class="lang" id="lang">සිංහල</button><a class="btn" href="#quote">Request a Quote ↗</a><button class="menu" id="menu">☰</button></div></div></header>
+<header id="header"><div class="wrap nav"><a class="brand" href="#home"><img class="brand-logo" src="https://raw.githubusercontent.com/lkwebforge-design/Yb-constructions/main/c0fa46f8-7f95-4ecb-bce4-dfa47e7bdd14.jpeg" alt="YB Construction logo"><span class="brand-copy"><strong>YB CONSTRUCTION</strong><small>ENGINEERING & HEAVY SERVICES</small></span></a><nav class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#machinery">Machinery</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#areas">Service Areas</a><a href="#contact">Contact</a></nav><div class="navright"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme"><span id="themeIcon" aria-hidden="true">☼</span></button><button class="lang" id="lang">සිංහල</button><a class="btn" href="#quote">Request a Quote ↗</a><button class="menu" id="menu">☰</button></div></div></header>
 <main>
 <section class="hero" id="home"><div class="wrap"><div class="eyebrow">CONSTRUCTION • ENGINEERING • HEAVY MACHINERY</div><h1>Engineering Strength.<br><em>Delivering Excellence.</em></h1><p>From demanding groundworks to dependable machinery and transport, YB Construction brings strength, capability and commitment to every project.</p><div class="actions"><a class="btn" href="#services">Explore Our Services ↗</a><a class="btn outline" href="#quote">Request a Quote</a></div><div class="stats"><div><b>04</b><small>Core services</small></div><div><b>25+</b><small>District coverage</small></div><div><b>KDY</b><small>Based in Kandy</small></div></div></div></section>
 <div class="ticker"><span>EXCAVATION <b>✳</b></span><span>ROCK BREAKING <b>✳</b></span><span>HEAVY MACHINERY <b>✳</b></span><span>MATERIAL HAULING <b>✳</b></span><span>ISLANDWIDE SERVICE <b>✳</b></span><span>EXCAVATION <b>✳</b></span><span>ROCK BREAKING <b>✳</b></span></div>
@@ -176,6 +211,7 @@ Object.assign(T,{
 "Contact YB Construction in Kandy for enquiries about excavation, rock breaking, heavy machinery services and construction material transport. Call, email or send your project details through WhatsApp.":"කැණීම්, ගල් කැඩීම, බර යන්ත්‍රෝපකරණ සහ ඉදිකිරීම් ද්‍රව්‍ය ප්‍රවාහනය පිළිබඳ විමසීම් සඳහා මහනුවර YB Construction අමතන්න. දුරකථනයෙන්, විද්‍යුත් තැපෑලෙන් හෝ WhatsApp හරහා ව්‍යාපෘති විස්තර එවන්න.",
 "Request a construction quotation from YB Construction. Share your required service, project location, site details and preferred date so our team can review your excavation, rock breaking, machinery or transport enquiry.":"YB Construction වෙතින් ඉදිකිරීම් මිල ගණන් ඉල්ලන්න. අවශ්‍ය සේවාව, ව්‍යාපෘති ස්ථානය, වැඩබිම් විස්තර සහ කැමති දිනය ලබාදෙන්න. අපගේ කණ්ඩායම ඔබගේ කැණීම්, ගල් කැඩීම, යන්ත්‍රෝපකරණ හෝ ප්‍රවාහන විමසීම සමාලෝචනය කරයි."
 });
+const themeToggle=document.getElementById('themeToggle'),themeIcon=document.getElementById('themeIcon');function applyTheme(theme){document.documentElement.dataset.theme=theme;const light=theme==='light';themeIcon.textContent=light?'☾':'☼';themeToggle.setAttribute('aria-label',light?'Switch to dark theme':'Switch to light theme');themeToggle.setAttribute('title',light?'Switch to dark theme':'Switch to light theme');document.querySelector('meta[name="theme-color"]')?.setAttribute('content',light?'#f5f5f1':'#111315');try{localStorage.setItem('yb-theme',theme)}catch(e){}}applyTheme(document.documentElement.dataset.theme||'dark');themeToggle.addEventListener('click',()=>applyTheme(document.documentElement.dataset.theme==='light'?'dark':'light'));
 const old=document.getElementById('lang');const btn=old.cloneNode(true);old.replaceWith(btn);
 const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
 let si=false;btn.addEventListener('click',()=>{si=!si;nodes.forEach(n=>{if(n.__en===undefined)n.__en=n.nodeValue;const k=n.__en.trim();if(T[k])n.nodeValue=n.__en.replace(k,si?T[k]:k)});document.querySelectorAll('input,textarea').forEach(e=>{if(e.placeholder&&!e.dataset.enPlaceholder)e.dataset.enPlaceholder=e.placeholder;const p=e.dataset.enPlaceholder;if(p&&T[p])e.placeholder=si?T[p]:p});btn.textContent=si?'English':'සිංහල';document.documentElement.lang=si?'si':'en';});})();
