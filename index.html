@@ -17,6 +17,66 @@ header{position:absolute;z-index:10;top:0;left:0;width:100%;height:90px;padding:
 @media(max-width:1000px){.services{display:none}.fleet{grid-template-columns:repeat(3,1fr);bottom:9%;gap:8px}.machine{height:clamp(125px,20vh,170px)}.s2-head{top:15%;left:6vw}.s2-head p{max-width:300px}.machine img{height:58%}}
 @media(max-width:650px){header{height:76px;padding:0 18px}.brand img{width:43px;height:43px}.brand span{font-size:17px}.menu{display:block}.nav{display:none;position:absolute;top:76px;left:0;right:0;background:rgba(14,17,15,.97);padding:22px;flex-direction:column;align-items:flex-start;gap:20px;border-bottom:1px solid var(--line)}header.open .nav{display:flex}.nav-actions{gap:12px}.hero-copy{left:22px;top:24%;width:calc(100% - 44px)}.hero h1{font-size:clamp(68px,17vw,112px);margin:20px 0}.hero-copy p{font-size:12px;max-width:290px}.bigword{font-size:43vw;bottom:18vh}.hero-bottom{left:20px;right:20px;bottom:25px;align-items:flex-end}.stats{gap:14px}.stat{padding-left:8px}.stat b{font-size:24px}.stat span{font-size:7px;letter-spacing:.08em}.cta{padding:13px 12px;gap:8px;font-size:8px}.scrollhint{display:none}.side-note,.counter,.progress{right:12px}.s2-head{top:14%;left:20px;right:20px}.s2-head h2{font-size:54px;margin:12px 0}.s2-head p{font-size:10px;line-height:1.5;max-width:300px}.fleet{left:20px;right:20px;bottom:11%;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.machine{height:clamp(105px,17vh,145px)}.machine img{height:56%}.machine .meta{padding:6px 7px}.machine small{font-size:7px;margin-bottom:2px}.machine b{font-size:13px}.s2-footer{left:20px;right:20px;bottom:3%;font-size:8px}.s2-footer span{max-width:52%}.machine:nth-child(n+5){display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* --- usability repair: natural scrolling + complete fleet details --- */
+html,body{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:auto}
+body{overflow-y:auto}
+.stage{position:relative;inset:auto;width:100%;height:auto;min-height:100svh;overflow:clip}
+.plate{position:fixed;inset:0}
+header{position:sticky;top:0;background:rgba(13,16,14,.78);backdrop-filter:blur(14px)}
+.hero{position:relative;min-height:100svh;height:auto}
+.hero-copy{top:24%;padding-bottom:170px}
+.hero-bottom{bottom:35px}
+.section2{position:relative;inset:auto;z-index:5;min-height:100svh;height:auto;opacity:1;visibility:visible;transform:none;padding:100px 0 36px;background:rgba(12,15,13,.58)}
+.section2:before{position:absolute;inset:0;pointer-events:none}
+.s2-head{position:relative;top:auto;left:auto;z-index:2;margin:0 7vw 34px;max-width:560px}
+.services{position:relative;top:auto;right:auto;z-index:2;width:auto;margin:0 7vw 28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.services h3{grid-column:1/-1}
+.services div{padding:12px;border:1px solid var(--line);background:rgba(18,22,19,.68)}
+.fleet{position:relative;left:auto;right:auto;bottom:auto;z-index:2;margin:0 7vw 35px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.machine{height:auto;min-height:0;overflow:hidden}
+.machine img{height:auto;aspect-ratio:16/10;object-fit:cover}
+.machine .meta{padding:14px}
+.machine small{font-size:9px}
+.machine b{font-size:clamp(17px,1.7vw,23px);margin-bottom:8px}
+.machine p{font-size:11px;line-height:1.65;color:var(--muted)}
+.s2-footer{position:relative;left:auto;right:auto;bottom:auto;margin:0 7vw;padding:20px 0 8px;border-top:1px solid var(--line);gap:16px;flex-wrap:wrap}
+.scrollhint{bottom:18px}
+.stage.is-s2 .section2{opacity:1;visibility:visible;transform:none}
+.stage.is-s2 .hero-copy,.stage.is-s2 .hero-bottom,.stage.is-s2 .bigword{opacity:1}
+.stage.is-s2 .plate.hero{opacity:.15}
+.stage.is-s2 .plate.second{opacity:.55}
+@media(max-width:1000px){
+ .fleet{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .services{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+ header{height:70px;padding:0 16px}
+ .hero{min-height:calc(100svh - 70px)}
+ .hero-copy{top:19%;left:20px;width:calc(100% - 52px);padding-bottom:120px}
+ .hero h1{font-size:clamp(64px,16vw,104px)}
+ .hero-bottom{left:16px;right:16px;bottom:22px;gap:12px;flex-wrap:wrap}
+ .stats{gap:12px}
+ .stat b{font-size:22px}
+ .cta{padding:12px 10px}
+ .section2{padding:88px 0 28px}
+ .s2-head{margin:0 20px 26px}
+ .s2-head h2{font-size:50px}
+ .s2-head p{font-size:12px}
+ .services{display:grid;margin:0 20px 22px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .services div{font-size:10px}
+ .fleet{left:auto;right:auto;bottom:auto;margin:0 20px 26px;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .machine{display:block!important}
+ .machine img{height:auto;aspect-ratio:4/3}
+ .machine .meta{padding:9px}
+ .machine small{font-size:7px}
+ .machine b{font-size:15px}
+ .machine p{font-size:10px;line-height:1.5}
+ .s2-footer{margin:0 20px;display:flex;align-items:flex-start;flex-direction:column;gap:12px;font-size:9px}
+ .side-note,.counter,.progress{display:none}
+ .scrollhint{display:flex}
+}
+
 </style>
 </head>
 <body>
@@ -43,28 +103,40 @@ header{position:absolute;z-index:10;top:0;left:0;width:100%;height:90px;padding:
 <div class="s2-head"><div class="eyebrow" data-en="The machinery behind the work" data-si="වැඩබිමේ ශක්තිය">The machinery behind the work</div><h2 data-en-html="Capability<br>you can count on." data-si-html="විශ්වාස කළ හැකි<br>හැකියාව.">Capability<br>you can count on.</h2><p data-en="A practical fleet selected for demanding groundwork, site preparation and material movement." data-si="පස් කැපීම, වැඩබිම් සකස් කිරීම සහ ද්‍රව්‍ය ප්‍රවාහනය සඳහා සූදානම් කළ යන්ත්‍ර සමූහයක්.">A practical fleet selected for demanding groundwork, site preparation and material movement.</p></div>
 <div class="services" id="services"><h3 data-en="What we do" data-si="අපගේ සේවාවන්">What we do</h3><div data-en="Chemical rock breaking" data-si="රසායනික ගල් කැඩීම">Chemical rock breaking</div><div data-en="Excavation & site preparation" data-si="කැණීම් සහ වැඩබිම් සකස් කිරීම">Excavation & site preparation</div><div data-en="Lorry transport" data-si="ලොරි ප්‍රවාහන සේවා">Lorry transport</div><div data-en="Construction materials" data-si="ඉදිකිරීම් ද්‍රව්‍ය">Construction materials</div></div>
 <div class="fleet">
-<article class="machine"><img src="3fcccdcd-1fde-484e-9bc5-afa75f9fe105.jpeg" alt="Kobelco SK120 excavator"><div class="meta"><small>01 / Excavation</small><b>Kobelco SK120</b></div></article>
-<article class="machine"><img src="1998e3ac-277e-4f8d-acd6-64ee331307f5.jpeg" alt="Mitsubishi Canter dump truck"><div class="meta"><small>02 / Transport</small><b>Mitsubishi Canter III</b></div></article>
-<article class="machine"><img src="5c45adf8-6d26-427d-830f-43dd5b6f6365.jpeg" alt="Mitsubishi WS3 wheel loader"><div class="meta"><small>03 / Loading</small><b>Mitsubishi WS3</b></div></article>
-<article class="machine"><img src="5c7c178e-4a18-48dd-9fa7-7c290f411412.jpeg" alt="Kobelco SK30SR compact excavator"><div class="meta"><small>04 / Compact work</small><b>Kobelco SK30SR</b></div></article>
-<article class="machine"><img src="a47777ee-92a4-4923-b6c3-b297330be685.jpeg" alt="Isuzu Forward Juston dump truck"><div class="meta"><small>05 / Haulage</small><b>Isuzu Forward Juston</b></div></article>
-<article class="machine"><img src="fb12c134-e5bc-4662-ba97-71c6480b8f92.jpeg" alt="Airman PDS125S compressor"><div class="meta"><small>06 / Equipment</small><b>Airman PDS125S</b></div></article>
+<article class="machine"><img src="3fcccdcd-1fde-484e-9bc5-afa75f9fe105.jpeg" alt="Kobelco SK120 excavator"><div class="meta"><small>01 / Excavation</small><b>Kobelco SK120</b><p>A powerful hydraulic excavator suited to heavy excavation, earthmoving, trenching and demanding site preparation.</p></div></article>
+<article class="machine"><img src="1998e3ac-277e-4f8d-acd6-64ee331307f5.jpeg" alt="Mitsubishi Canter dump truck"><div class="meta"><small>02 / Transport</small><b>Mitsubishi Canter III</b><p>A dependable dump truck for transporting soil, aggregate and construction materials to and from your site.</p></div></article>
+<article class="machine"><img src="5c45adf8-6d26-427d-830f-43dd5b6f6365.jpeg" alt="Mitsubishi WS3 wheel loader"><div class="meta"><small>03 / Loading</small><b>Mitsubishi WS3</b><p>A wheel loader designed for loading, shifting and handling loose materials efficiently around construction sites.</p></div></article>
+<article class="machine"><img src="5c7c178e-4a18-48dd-9fa7-7c290f411412.jpeg" alt="Kobelco SK30SR compact excavator"><div class="meta"><small>04 / Compact work</small><b>Kobelco SK30SR</b><p>A compact excavator ideal for tighter work areas, smaller-scale digging, drainage and precision excavation.</p></div></article>
+<article class="machine"><img src="a47777ee-92a4-4923-b6c3-b297330be685.jpeg" alt="Isuzu Forward Juston dump truck"><div class="meta"><small>05 / Haulage</small><b>Isuzu Forward Juston</b><p>A practical tipper truck for hauling earth, sand, rubble and other construction loads.</p></div></article>
+<article class="machine"><img src="fb12c134-e5bc-4662-ba97-71c6480b8f92.jpeg" alt="Airman PDS125S compressor"><div class="meta"><small>06 / Equipment</small><b>Airman PDS125S</b><p>A portable air compressor providing compressed air for suitable pneumatic tools and on-site construction work.</p></div></article>
 </div>
 <div class="s2-footer" id="contact"><span data-en="141/F, Mampitiya, Handessa, Pandeniya, Kandy" data-si="141/F, මාම්පිටිය, හන්දෙස්ස, පණ්ඩෙනිය, මහනුවර">141/F, Mampitiya, Handessa, Pandeniya, Kandy</span><a href="https://wa.me/94742104532" target="_blank" rel="noopener">074 210 4532 ↗</a><span>YB CONSTRUCTION ©</span></div>
 </section>
 </main>
 <script>
-(()=>{const stage=document.getElementById('stage'),header=document.getElementById('header'),counter=document.getElementById('counter');let second=false,locked=false,lang='en',startY=0;
-const setState=(next)=>{if(locked||next===second)return;locked=true;second=next;stage.classList.toggle('is-s2',second);counter.textContent=second?'02 / 02':'01 / 02';setTimeout(()=>locked=false,950);header.classList.remove('open')};
-const toggle=()=>setState(!second);window.addEventListener('wheel',e=>{e.preventDefault();if(Math.abs(e.deltaY)>4)setState(e.deltaY>0)},{passive:false});
-window.addEventListener('touchstart',e=>{startY=e.touches[0].clientY},{passive:true});window.addEventListener('touchmove',e=>{e.preventDefault()},{passive:false});window.addEventListener('touchend',e=>{const d=startY-e.changedTouches[0].clientY;if(Math.abs(d)>30)setState(d>0)},{passive:true});
-window.addEventListener('keydown',e=>{if(['ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();setState(true)}if(['ArrowUp','PageUp'].includes(e.key)){e.preventDefault();setState(false)}});
-document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();setState(a.dataset.go==='1')}));
-document.getElementById('menu').addEventListener('click',()=>header.classList.toggle('open'));
-document.getElementById('lang').addEventListener('click',()=>{lang=lang==='en'?'si':'en';document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset[lang]);document.querySelectorAll('[data-en-html]').forEach(el=>el.innerHTML=el.dataset[lang+'Html']);document.getElementById('lang').textContent=lang==='en'?'සිංහල / EN':'EN / සිංහල'});
-document.querySelector('.brand').addEventListener('click',e=>{e.preventDefault();setState(false)});
-window.addEventListener('load',()=>{setTimeout(()=>stage.classList.add('ready'),80)});
-if(matchMedia('(prefers-reduced-motion: reduce)').matches){stage.classList.add('ready')}
+(()=> {
+ const header=document.getElementById('header');
+ const langButton=document.getElementById('lang');
+ let lang='en';
+ document.getElementById('menu').addEventListener('click',()=>header.classList.toggle('open'));
+ document.querySelectorAll('[data-go]').forEach(link=>link.addEventListener('click',event=>{
+   event.preventDefault();
+   header.classList.remove('open');
+   const target=link.dataset.go==='1'?document.getElementById('fleet'):document.getElementById('home');
+   target?.scrollIntoView({behavior:'smooth',block:'start'});
+ }));
+ document.querySelector('.brand').addEventListener('click',event=>{
+   event.preventDefault();
+   window.scrollTo({top:0,behavior:'smooth'});
+   header.classList.remove('open');
+ });
+ langButton.addEventListener('click',()=>{
+   lang=lang==='en'?'si':'en';
+   document.documentElement.lang=lang;
+   document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[lang]||el.dataset.en});
+   document.querySelectorAll('[data-en-html]').forEach(el=>{el.innerHTML=el.dataset[lang+'Html']||el.dataset.enHtml});
+   langButton.textContent=lang==='en'?'සිංහල / EN':'EN / සිංහල';
+ });
 })();
 </script>
 </body></html>
